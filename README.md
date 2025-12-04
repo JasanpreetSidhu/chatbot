@@ -1,4 +1,4 @@
-# 💬 Chatbot template
+# 💬 Portfolio Website
 
 A simple portfolio website with a chatbot using OpenAI's GPT-3.5.
 
